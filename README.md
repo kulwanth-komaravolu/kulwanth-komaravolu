@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **kulwanth-komaravolu/kulwanth-komaravolu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -15,9 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🌱 I’m currently learning
--
-- Go programming language
-- js
-- sql 
+## 🌱 I’m currently learning
 
+- AI & ML
+- Web (Svelte, HTMX + Alpine)
